@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "323252229860",
+    "project_id": "neo-nurture-1rla3i",
+    "storage_bucket": "neo-nurture-1rla3i.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:323252229860:android:869163215efaf0ed08fef1",
+        "android_client_info": {
+          "package_name": "com.mycompany.neonurture"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCI_QkyCYj7oRN7HApMlPiJxdZR45WDXvY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:323252229860:android:7f5c4bfe9b5d957608fef1",
+        "android_client_info": {
+          "package_name": "com.neonurture.caretracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCI_QkyCYj7oRN7HApMlPiJxdZR45WDXvY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
